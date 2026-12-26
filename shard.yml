@@ -1,0 +1,10 @@
+name: ara4684
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Internet of Things Curator — home internet of things curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4684, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4684:
+    main: src/main.cr
